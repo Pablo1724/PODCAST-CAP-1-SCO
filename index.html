@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podcast: El Secreto de la Luz</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-color: #f0f4f8; /* Fondo suave azulado */
+    color: #333;
+  }
+  .container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  }
+  h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .subtitle {
+    text-align: center;
+    color: #7f8c8d;
+    margin-bottom: 30px;
+    font-weight: 300;
+  }
+  .player-controls {
+    text-align: center;
+    margin-bottom: 30px;
+    background: #e8f4fc;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  button {
+    background-color: #e67e22; /* Naranja vibrante para contraste */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 6px rgba(230, 126, 34, 0.3);
+  }
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(230, 126, 34, 0.4);
+    background-color: #d35400;
+  }
+  button:disabled {
+    background-color: #bdc3c7;
+    box-shadow: none;
+    cursor: not-allowed;
+    transform: none;
+  }
+  .script {
+    background-color: #ffffff;
+    padding: 0 15px;
+  }
+  .speaker {
+    font-weight: 700;
+    color: #2980b9;
+    display: block;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .dialogue {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    border-left: 3px solid #eee;
+    padding-left: 15px;
+  }
+  /* Imágenes temáticas */
+  .podcast-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  #status {
+    margin-top: 15px;
+    font-style: italic;
+    color: #555;
+    font-weight: 500;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Podcast: Conexiones del Mañana</h1>
+  <div class="subtitle">Episodio 1: Atrapando la Luz</div>
+  
+  <div class="player-controls">
+    <button id="playButton" onclick="playPodcast()">
+      <span style="margin-right: 5px;">▶️</span> Escuchar Episodio
+    </button>
+    <div id="status">Haz clic para generar el audio</div>
+  </div>
+
+  <div class="script">
+    <!-- Imagen Intro -->
+    <img src="https://placehold.co/800x300/1a1a2e/ffffff?text=Física+de+la+Luz:+Reflexión+Total" alt="Concepto Reflexión Interna Total" class="podcast-img">
+
+    <div class="dialogue">
+      <span class="speaker">Alex (Host):</span> ¡Bienvenidos de nuevo! Hoy vamos a lo más básico pero alucinante. Ingeniera Elena, una pregunta rápida: Si la luz viaja en línea recta... ¿cómo hace para tomar curvas dentro de un cable sin salirse?
+    </div>
+    
+    <div class="dialogue">
+      <span class="speaker">Ing. Elena (Experta):</span> ¡Esa es la pregunta del millón, Alex! Todo se debe a un fenómeno físico llamado "Reflexión Interna Total". Imagina que estás bajo el agua en una piscina y miras hacia arriba. Si miras en cierto ángulo, la superficie del agua actúa como un espejo perfecto.
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Alex (Host):</span> O sea, ¿la luz rebota y se queda adentro?
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Ing. Elena (Experta):</span> Exactamente. El núcleo de la fibra es como esa agua. La luz intenta salir, pero choca contra el revestimiento en un ángulo tan rasante que rebota hacia adentro una y otra vez. ¡Puede rebotar kilómetros sin perderse!
+    </div>
+
+    <!-- Imagen Tipos Fibra -->
+    <img src="https://placehold.co/800x300/27ae60/ffffff?text=Monomodo+vs+Multimodo" alt="Tipos de Fibra Óptica" class="podcast-img">
+
+    <div class="dialogue">
+      <span class="speaker">Alex (Host):</span> Increíble. Pero he oído que hay dos tipos de fibra: Monomodo y Multimodo. ¿Cuál es la diferencia? ¿Una es mejor que la otra?
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Ing. Elena (Experta):</span> Piensa en la Multimodo como una carretera ancha. La luz puede tomar varios caminos o "modos", rebotando mucho. Es genial para distancias cortas, como dentro de un edificio.
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Alex (Host):</span> ¿Y la Monomodo?
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Ing. Elena (Experta):</span> La Monomodo es un túnel súper estrecho. La luz solo tiene un camino posible: recto por el centro. Como no rebota tanto, viaja más rápido y más lejos sin cansarse. Es la reina de las largas distancias.
+    </div>
+
+    <div class="dialogue">
+      <span class="speaker">Alex (Host):</span> ¡Fascinante! Así que ya saben: para cruzar el océano, Monomodo; para conectar la oficina, Multimodo. ¡Gracias Elena!
+    </div>
+  </div>
+</div>
+
+<script>
+  async function playPodcast() {
+    const btn = document.getElementById('playButton');
+    const status = document.getElementById('status');
+    
+    btn.disabled = true;
+    status.textContent = "🎙️ Generando voces con IA... espera un momento...";
+
+    try {
+      const audioData = await generateSpeech();
+      
+      if (audioData) {
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const audioBuffer = await audioCtx.decodeAudioData(audioData);
+        const source = audioCtx.createBufferSource();
+        source.buffer = audioBuffer;
+        source.connect(audioCtx.destination);
+        source.start();
+        
+        status.textContent = "🔊 Reproduciendo ahora...";
+        source.onended = () => {
+            btn.disabled = false;
+            status.textContent = "✅ Reproducción finalizada. ¿Escuchar de nuevo?";
+        };
+      } else {
+        throw new Error("No se recibieron datos de audio.");
+      }
+    } catch (error) {
+      console.error("Error:", error);
+      status.textContent = "⚠️ Error al generar audio. Revisa la consola o intenta de nuevo.";
+      btn.disabled = false;
+    }
+  }
+
+  async function generateSpeech() {
+    const apiKey = ""; // Se inyecta automáticamente
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent?key=${apiKey}`;
+
+    const payload = {
+      contents: [{
+        parts: [{
+          text: `
+Puck: ¡Bienvenidos de nuevo! Hoy vamos a lo más básico pero alucinante. Ingeniera Elena, una pregunta rápida: Si la luz viaja en línea recta... ¿cómo hace para tomar curvas dentro de un cable sin salirse?
+Kore: ¡Esa es la pregunta del millón, Alex! Todo se debe a un fenómeno físico llamado "Reflexión Interna Total". Imagina que estás bajo el agua en una piscina y miras hacia arriba. Si miras en cierto ángulo, la superficie del agua actúa como un espejo perfecto.
+Puck: O sea, ¿la luz rebota y se queda adentro?
+Kore: Exactamente. El núcleo de la fibra es como esa agua. La luz intenta salir, pero choca contra el revestimiento en un ángulo tan rasante que rebota hacia adentro una y otra vez. ¡Puede rebotar kilómetros sin perderse!
+Puck: Increíble. Pero he oído que hay dos tipos de fibra: Monomodo y Multimodo. ¿Cuál es la diferencia? ¿Una es mejor que la otra?
+Kore: Piensa en la Multimodo como una carretera ancha. La luz puede tomar varios caminos o "modos", rebotando mucho. Es genial para distancias cortas, como dentro de un edificio.
+Puck: ¿Y la Monomodo?
+Kore: La Monomodo es un túnel súper estrecho. La luz solo tiene un camino posible: recto por el centro. Como no rebota tanto, viaja más rápido y más lejos sin cansarse. Es la reina de las largas distancias.
+Puck: ¡Fascinante! Así que ya saben: para cruzar el océano, Monomodo; para conectar la oficina, Multimodo. ¡Gracias Elena!
+`
+        }]
+      }],
+      generationConfig: {
+        responseModalities: ["AUDIO"],
+        speechConfig: {
+          voiceConfig: {
+            multiSpeakerVoiceConfig: {
+              speakerVoiceConfigs: [
+                { speaker: "Puck", voiceConfig: { prebuiltVoiceConfig: { voiceName: "Puck" } } }, // Alex (Host)
+                { speaker: "Kore", voiceConfig: { prebuiltVoiceConfig: { voiceName: "Kore" } } }  // Elena (Experta)
+              ]
+            }
+          }
+        }
+      }
+    };
+
+    // Retry logic
+    for (let i = 0; i < 5; i++) {
+      try {
+        const response = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+
+        const data = await response.json();
+        const base64Audio = data.candidates[0].content.parts[0].inlineData.data;
+        
+        // Convert base64 to PCM
+        const binaryString = window.atob(base64Audio);
+        const len = binaryString.length;
+        const bytes = new Uint8Array(len);
+        for (let j = 0; j < len; j++) {
+          bytes[j] = binaryString.charCodeAt(j);
+        }
+        
+        return pcmToWav(bytes, 24000); 
+
+      } catch (e) {
+        console.error("TTS Error:", e);
+        if (i === 4) throw e;
+        await new Promise(r => setTimeout(r, Math.pow(2, i) * 1000));
+      }
+    }
+  }
+
+  // PCM to WAV Converter
+  function pcmToWav(pcmData, sampleRate) {
+    const numChannels = 1;
+    const bitsPerSample = 16;
+    const byteRate = (sampleRate * numChannels * bitsPerSample) / 8;
+    const blockAlign = (numChannels * bitsPerSample) / 8;
+    const wavHeader = new ArrayBuffer(44);
+    const view = new DataView(wavHeader);
+
+    writeString(view, 0, 'RIFF');
+    view.setUint32(4, 36 + pcmData.length, true);
+    writeString(view, 8, 'WAVE');
+    writeString(view, 12, 'fmt ');
+    view.setUint32(16, 16, true);
+    view.setUint16(20, 1, true);
+    view.setUint16(22, numChannels, true);
+    view.setUint32(24, sampleRate, true);
+    view.setUint32(28, byteRate, true);
+    view.setUint16(32, blockAlign, true);
+    view.setUint16(34, bitsPerSample, true);
+    writeString(view, 36, 'data');
+    view.setUint32(40, pcmData.length, true);
+
+    const wavBody = new Uint8Array(wavHeader.byteLength + pcmData.length);
+    wavBody.set(new Uint8Array(wavHeader), 0);
+    wavBody.set(pcmData, wavHeader.byteLength);
+
+    return wavBody.buffer;
+  }
+
+  function writeString(view, offset, string) {
+    for (let i = 0; i < string.length; i++) {
+      view.setUint8(offset + i, string.charCodeAt(i));
+    }
+  }
+</script>
+
+</body>
+</html>
